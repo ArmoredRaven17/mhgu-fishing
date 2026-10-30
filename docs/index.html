@@ -23,6 +23,7 @@
     </span>
     <input type="file" id="importFile" accept=".json,application/json" class="hidden">
     <button id="saverBtn" class="btn tiny">Screen Saver</button>
+    <button id="aboutBtn" class="icon-btn" title="About" aria-label="About">&#8505;</button>
     <button id="linksBtn" class="icon-btn" title="Other MHGU apps" aria-label="Other MHGU apps">&#128279;</button>
     <button id="themeBtn" class="icon-btn" title="Theme" aria-label="Theme">&#9881;</button>
     <div class="stats">
@@ -463,6 +464,19 @@
   </div>
 </div>
 
+<!-- ── About modal ─────────────────────────────────────────────────────── -->
+<div id="aboutModal" class="modal hidden">
+  <div class="modal-card">
+    <h2>About</h2>
+    <p>An unofficial, non-commercial fan toy: a fishing sim on the game's own tables &mdash; prepare at camp, travel to a locale, come home with the catch.</p>
+    <p><strong>AI Use:</strong> Anthropic's <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> was used for decoding the ROMs, extracting assets, code generation and code assistance. <strong>However, this app was manually reviewed, tested, validated and revised by me.</strong></p>
+    <p class="muted">Monster Hunter content is owned by Capcom. This tool is not affiliated with or endorsed by Capcom.</p>
+    <div class="row end gap">
+      <button id="aboutClose" class="btn">Close</button>
+    </div>
+  </div>
+</div>
+
 <!-- ── Settings modal ──────────────────────────────────────────────────── -->
 <div id="themeModal" class="modal hidden">
   <div class="modal-box theme-box">
@@ -535,7 +549,7 @@
 <script src="prep.js?v=356"></script>
 <script src="fishing.js?v=356"></script>
 <script src="quest.js?v=356"></script>
-<script src="ui.js?v=357"></script>
+<script src="ui.js?v=359"></script>
 <script src="savefile.js?v=356"></script>
 <script src="screensaver.js?v=356"></script>
 </body>

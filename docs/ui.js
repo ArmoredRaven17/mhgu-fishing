@@ -712,6 +712,9 @@
   el('linksBtn').onclick = () => el('linksModal').classList.remove('hidden');
   el('linksClose').onclick = () => el('linksModal').classList.add('hidden');
   el('linksModal').onclick = e => { if (e.target.id === 'linksModal') el('linksModal').classList.add('hidden'); };
+  el('aboutBtn').onclick = () => el('aboutModal').classList.remove('hidden');
+  el('aboutClose').onclick = () => el('aboutModal').classList.add('hidden');
+  el('aboutModal').onclick = e => { if (e.target.id === 'aboutModal') el('aboutModal').classList.add('hidden'); };
 
   window.MF_UI = { show, modal, refresh, renderHeader };
 
